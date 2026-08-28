@@ -1,7 +1,7 @@
 # Dynamic Demand Response Framework using Apriori, RADAR, and Reinforcement Learning
 
 ## Overview
-This project demonstrates a dynamic and intelligent demand response (DR) program aimed at reducing energy consumption during peak hours while ensuring fair and efficient energy allocation among residential users. The strategy combines data-driven analysis, auction-based selection, and real-time decision-making through a hybrid framework that integrates the **Apriori algorithm**, **RADAR optimization**, and **Reinforcement Learning (RL)**.
+This project demonstrates a dynamic and intelligent demand response (DR) program aimed at reducing energy consumption during peak hours while ensuring fair and efficient energy allocation among residential users. The strategy combines data-driven analysis, auction-based selection, and real-time decision-making through a hybrid framework that integrates the **[Apriori algorithm](https://github.com/mortezakhakidev/Consumption-Pattern-Recognition)**, **RADAR optimization**, and **Reinforcement Learning (RL)**.
 
 ## Framework Workflow
 
